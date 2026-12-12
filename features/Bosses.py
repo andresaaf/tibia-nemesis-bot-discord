@@ -43,7 +43,7 @@ BOSSES = {
         'name': 'Arachir the Ancient One',
         'emoji': 'ArachirTheAncientOne',
         'role': 'Arachir the Ancient One',
-        'price': 200000
+        'price': 300000
     },
     'Arthom the Hunter': {
         'name': 'Arthom the Hunter',
@@ -57,7 +57,7 @@ BOSSES = {
         'name': 'Barbaria',
         'emoji': 'Barbaria',
         'role': 'Barbaria',
-        'price': 200000
+        'price': 300000
     },
     'Battlemaster Zunzu': {
         'name': 'Battlemaster Zunzu',
@@ -92,7 +92,7 @@ BOSSES = {
         'name': 'Big Boss Trolliver',
         'emoji': 'BigBossTrolliver',
         'role': 'Big Boss Trolliver',
-        'price': 200000
+        'price': 300000
     },
     'Burster': {
         'name': 'Burster',
@@ -142,13 +142,13 @@ BOSSES = {
         'name': 'Dharalion',
         'emoji': 'Dharalion',
         'role': 'Dharalion',
-        'price': 200000
+        'price': 300000
     },
     'Diblis the Fair': {
         'name': 'Diblis the Fair',
         'emoji': 'DiblisTheFair',
         'role': 'Diblis the Fair',
-        'price': 200000
+        'price': 300000
     },
     'Dire Penguin': {
         'name': 'Dire Penguin',
@@ -181,7 +181,7 @@ BOSSES = {
         'emoji': 'Dreadmaw',
         'role': 'Dreadmaw',
         'persist': True,
-        'price': 200000
+        'price': 300000
     },
     'Dreadmaw - West': {
         'name': 'Dreadmaw (West)',
@@ -232,7 +232,7 @@ BOSSES = {
         'emoji': 'FlamecallerZazrak',
         'role': 'Flamecaller Zazrak',
         'persist': True,
-        'price': 200000
+        'price': 300000
     },
     'Flamecaller Zazrak - Mountain': {
         'name': 'Flamecaller Zazrak (Mountain)',
@@ -277,13 +277,13 @@ BOSSES = {
         'name': 'Foreman Kneebiter',
         'emoji': 'ForemanKneebiter',
         'role': 'Foreman Kneebiter',
-        'price': 200000
+        'price': 300000
     },
     'Furyosa': {
         'name': 'Furyosa',
         'emoji': 'Furyosa',
         'role': 'Furyosa',
-        'price': 600000
+        'price': 800000
     },
     'Gaz\'haragoth': {
         'name': "Gaz'haragoth",
@@ -296,7 +296,7 @@ BOSSES = {
         'name': 'General Murius',
         'emoji': 'GeneralMurius',
         'role': 'General Murius',
-        'price': 200000
+        'price': 300000
     },
     'Ghazbaran': {
         'name': 'Ghazbaran',
@@ -311,7 +311,7 @@ BOSSES = {
         'name': 'Grandfather Tridian',
         'emoji': 'GrandfatherTridian',
         'role': 'Grandfather Tridian',
-        'price': 200000
+        'price': 300000
     },
     'Grand Mother Foulscale': {
         'name': 'Grand Mother Foulscale',
@@ -327,7 +327,7 @@ BOSSES = {
         'name': 'Gravelord Oshuran',
         'emoji': 'GravelordOshuran',
         'role': 'Gravelord Oshuran',
-        'price': 300000
+        'price': 400000
     },
     'Groam': {
         'name': 'Groam',
@@ -347,7 +347,7 @@ BOSSES = {
         'name': 'Hairman the Huge',
         'emoji': 'HairmanTheHuge',
         'role': 'Hairman the Huge',
-        'price': 200000
+        'price': 300000
     },
     'Hatebreeder': {
         'name': 'Hatebreeder',
@@ -359,7 +359,7 @@ BOSSES = {
         'name': 'High Templar Cobrass',
         'emoji': 'HighTemplarCobrass',
         'role': 'High Templar Cobrass',
-        'price': 200000
+        'price': 300000
     },
     'Hirintror': {
         'name': 'Hirintror',
@@ -397,7 +397,7 @@ BOSSES = {
         'name': 'Man in the Cave',
         'emoji': 'ManInTheCave',
         'role': 'Man in the Cave',
-        'price': 200000
+        'price': 300000
     },
     'Massacre': {
         'name': 'Massacre',
@@ -453,7 +453,7 @@ BOSSES = {
         'name': 'Ocyakao',
         'emoji': 'Ocyakao',
         'role': 'Ocyakao',
-        'price': 200000
+        'price': 400000
     },
     'Omrafir': {
         'name': 'Omrafir',
@@ -517,13 +517,13 @@ BOSSES = {
         'name': 'Rukor Zad',
         'emoji': 'RukorZad',
         'role': 'Rukor Zad',
-        'price': 200000
+        'price': 300000
     },
     'Shlorg': {
         'name': 'Shlorg',
         'emoji': 'Shlorg',
         'role': 'Shlorg',
-        'price': 200000
+        'price': 400000
     },
     'Sir Leopold': {
         'name': 'Sir Leopold',
@@ -540,13 +540,13 @@ BOSSES = {
         'name': 'Sir Valorcrest',
         'emoji': 'SirValorcrest',
         'role': 'Sir Valorcrest',
-        'price': 200000
+        'price': 300000
     },
     'Smuggler Baron Silvertoe': {
         'name': 'Smuggler Baron Silvertoe',
         'emoji': 'SmugglerBaronSilvertoe',
         'role': 'Smuggler Baron Silvertoe',
-        'price': 200000
+        'price': 300000
     },
     'The Abomination': {
         'name': 'The Abomination',
@@ -558,7 +558,7 @@ BOSSES = {
         'name': 'The Big Bad One',
         'emoji': 'TheBigBadOne',
         'role': 'The Big Bad One',
-        'price': 200000
+        'price': 300000
     },
     'The Blightfather': {
         'name': 'The Blightfather',
@@ -573,19 +573,19 @@ BOSSES = {
         'name': 'The Evil Eye',
         'emoji': 'TheEvilEye',
         'role': 'The Evil Eye',
-        'price': 200000
+        'price': 300000
     },
     'The Frog Prince': {
         'name': 'The Frog Prince',
         'emoji': 'TheFrogPrince',
         'role': 'The Frog Prince',
-        'price': 200000
+        'price': 300000
     },
     'The Handmaiden': {
         'name': 'The Handmaiden',
         'emoji': 'TheHandmaiden',
         'role': 'The Handmaiden',
-        'price': 200000,
+        'price': 300000,
         'check_thresholds': { 'warn': 45, 'alert': 90, 'reset': 180 }
     },
     'The Hungerer': {
@@ -617,7 +617,7 @@ BOSSES = {
         'name': 'The Old Whopper',
         'emoji': 'TheOldWhopper',
         'role': 'The Old Whopper',
-        'price': 200000
+        'price': 300000
     },
     'The Pale Count': {
         'name': 'The Pale Count',
@@ -638,7 +638,7 @@ BOSSES = {
         'emoji': 'TheVoiceOfRuin',
         'role': 'The Voice of Ruin',
         'persist': True,
-        'price': 200000
+        'price': 400000
     },
     'The Voice of Ruin - Ghastly': {
         'name': 'Voice of Ruin (Ghastly)',
@@ -656,7 +656,7 @@ BOSSES = {
         'name': 'The Welter',
         'emoji': 'TheWelter',
         'role': 'The Welter',
-        'price': 200000
+        'price': 400000
     },
     'Troll Guard': {
         'name': 'Troll Guard',
@@ -690,7 +690,7 @@ BOSSES = {
         'name': 'Tzumrah the Dazzler',
         'emoji': 'TzumrahTheDazzler',
         'role': 'Tzumrah the Dazzler',
-        'price': 300000
+        'price': 400000
     },
     'Undead Cavebear': {
         'name': 'Undead Cavebear',
@@ -702,7 +702,7 @@ BOSSES = {
         'name': 'Warlord Ruzad',
         'emoji': 'WarlordRuzad',
         'role': 'Warlord Ruzad',
-        'price': 200000
+        'price': 300000
     },
     'White Pale': {
         'name': 'White Pale',
@@ -747,7 +747,7 @@ BOSSES = {
         'name': 'Xenia',
         'emoji': 'Xenia',
         'role': 'Xenia',
-        'price': 200000
+        'price': 300000
     },
     'Yaga the Crone': {
         'name': 'Yaga the Crone',
@@ -772,14 +772,14 @@ BOSSES = {
         'name': 'Zarabustor',
         'emoji': 'Zarabustor',
         'role': 'Zarabustor',
-        'price': 600000,
+        'price': 800000,
         'check_thresholds': { 'warn': 7, 'alert': 15, 'reset': 30 }
     },
     'Zevelon Duskbringer': {
         'name': 'Zevelon Duskbringer',
         'emoji': 'ZevelonDuskbringer',
         'role': 'Zevelon Duskbringer',
-        'price': 200000
+        'price': 300000
     },
     'Zomba': {
         'name': 'Zomba',
@@ -805,6 +805,6 @@ BOSSES = {
         'name': 'Zushuka',
         'emoji': 'Zushuka',
         'role': 'Zushuka',
-        'price': 200000
+        'price': 400000
     }
 }
